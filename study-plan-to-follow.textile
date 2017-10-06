@@ -1,0 +1,10 @@
+				-awsservices				-googleservices	
+-docker	7oct	-kubernetes theory all 	11oct,12oct	-vpc + nw	13oct	-puppet	14oct,15oct	-vpc + nw	4oct,7oct,8oct
+-docker compose	7oct	+ nilesh demo github	11oct,12oct	-ec2	16oct	-python	Daily 1 hr	-ec2	9oct
+-docker swarm	8oct			-lb	17oct			-lb	10oct
+				-autoscaling + lauch config	18oct			-s3	5oct
+				-cf	19oct			-bq	5oct
+				-labmda	20oct,21oct			-ds	6oct
+				-cloudwatch	23oct,24oct			-iam	9oct,10oct
+				-cloudtrailer	25oct,26oct				
+				-route53	27oct,28oct				
